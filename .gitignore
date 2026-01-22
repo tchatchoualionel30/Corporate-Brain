@@ -1,0 +1,14 @@
+# Fichiers python compilés
+__pycache__/
+*.pyc
+
+# Variables d'environnement (TRÈS IMPORTANT : Cache ta clé API)
+.env
+
+# Environnement virtuel (Trop lourd pour GitHub)
+venv/
+.venv/
+env/
+
+# Fichiers systèmes
+.DS_Store
